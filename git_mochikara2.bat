@@ -6,7 +6,11 @@ bin\yt-dlp.exe -U
 ahk\MochiutaSC\bin\yt-dlp.exe -U
 "C:\Program Files\AutoHotkey\Compiler\Ahk2Exe.exe" /in "ahk\MochiutaSC\MochiutaSC.ahk" /out "ahk\MochiutaSC\MochiutaSC.exe"
 "C:\mochikara2\bin\Sync_mochikara2OneDrive.ffs_gui"
-"C:\mochikara2\bin\Sync_mochikara2D.ffs_gui"
+if exist D:\ (
+    "C:\mochikara2\bin\Sync_mochikara2D.ffs_gui"
+) else (
+    echo Dドライブが存在しません
+)
 
 pause "git 実行してもよろしいですか？"
 cd /d D:\karaoke\プレイリスト
